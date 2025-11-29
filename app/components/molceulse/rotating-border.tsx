@@ -1,41 +1,26 @@
 "use client";
 
+import { BorderBeam } from "@/components/ui/border-beam";
 import { motion } from "framer-motion";
 
-export default function GlowBorderPill() {
-  return (
-    <motion.div
-      animate={{ rotate: 360 }}
-      transition={{
-        duration: 4,
-        repeat: Infinity,
-        ease: "linear",
-      }}
-      className="
-        relative p-[2px] 
-        rounded-full 
-        overflow-hidden
-        w-fit
-        "
-      style={{
-        // Border gradient
-        background:
-          "conic-gradient(from 0deg, #ff0000, #a855f7, #ff0000)",
-        // Mask supaya cuma border yg keliatan
-        mask: "linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0)",
-        WebkitMask:
-          "linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0)",
-        maskComposite: "exclude",
-        WebkitMaskComposite: "xor",
-      }}
-    >
-      {/* Glow very subtle */}
-      <div className="absolute inset-0 rounded-full bg-red-500/30 blur-[10px] opacity-20 pointer-events-none" />
+export default function MagicBorder() {
+    return (
+        <motion.div
+            initial={{ opacity: 0, y: 25 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.3, ease: "easeOut" }}
+            className="relative w-fit rounded-full px-6 py-2 bg-black backdrop-blur-sm">
+            <BorderBeam
+                className="rounded-full"
+                colorFrom="red"
+                colorTo="purple"
+                duration={4}
+                size={120}
+            />
 
-      {/* Content */}
-      <div className="relative rounded-full px-6 py-2 bg-transparent text-white">
-        Smart Ai Interview Agent
-      </div>
-    </motion.div>
-  );
+            <span className="text-neutral-200 relative z-10">
+                Smart Ai Interview Agent
+            </span>
+        </motion.div>
+    );
 }

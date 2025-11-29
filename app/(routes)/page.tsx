@@ -4,11 +4,12 @@ import Navbar from "../components/organisms/navbar";
 import PatternBG from "../components/template/backgroundPatern";
 import Hero from "../components/template/hero";
 import Patern from "../components/template/patern2";
+import VelocityText from "../components/molceulse/velocity-text";
 
 export default function Home() {
   return (
     <>
-      <div className="dark:bg-black relative min-h-screen ">
+      <div className="bg-black relative min-h-screen overflow-hidden">
         
           <Patern />
         
@@ -19,6 +20,7 @@ export default function Home() {
         
         <div>
           <Hero />
+          <VelocityText/>
         </div>
 
       </div>

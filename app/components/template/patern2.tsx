@@ -1,6 +1,6 @@
 export default function Patern() {
     return (
-        <div className="min-h-screen w-full   absolute z-0 bg-black">
+        <div className="min-h-screen w-full   fixed z-0 bg-black">
             {/* Prismatic Aurora Burst - Multi-layered Gradient */}
              <div
       className="absolute inset-0 z-0"

@@ -6,7 +6,7 @@ export default function PatternBG() {
   return (
     <div className="pointer-events-none select-none z-0">
       <Image
-        src={images.backgroundPatern} // otomatis terisi dari upload
+        src={images.backgroundPatern} 
         alt="pattern"
         fill
         className="object-cover opacity-10 absolute inset-0"
